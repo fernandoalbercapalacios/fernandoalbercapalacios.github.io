@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://fernandoalbercapalacios.github.io/sitemap.xml
