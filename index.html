@@ -9,6 +9,9 @@
 <meta name="description" content="Emprendedor digital peruano, licenciado en Administración por la UPAO. Fundador de Codespot, Mi Registro, Washio y Norte Aéreo.">
 <link rel="canonical" href="https://fernandoalbercapalacios.github.io/">
 <meta property="og:type" content="profile">
+<meta property="og:site_name" content="Fernando Alberca Palacios">
+<meta property="og:url" content="https://fernandoalbercapalacios.github.io/">
+<meta name="application-name" content="Fernando Alberca Palacios">
 <meta property="og:image" content="https://fernandoalbercapalacios.github.io/fernando-alberca-palacios.jpg">
 <meta property="og:title" content="Fernando Alberca Palacios · Emprendedor digital">
 <meta property="og:description" content="Fundador de Codespot, Mi Registro, Washio y Norte Aéreo.">
@@ -22,10 +25,20 @@
   "@context": "https://schema.org",
   "@graph": [
     {
+      "@type": "WebSite",
+      "@id": "https://fernandoalbercapalacios.github.io/#sitio",
+      "name": "Fernando Alberca Palacios",
+      "alternateName": ["Fernando Enrique Alberca Palacios", "Fernando Alberca"],
+      "url": "https://fernandoalbercapalacios.github.io/",
+      "inLanguage": "es",
+      "publisher": { "@id": "https://fernandoalbercapalacios.github.io/#persona" }
+    },
+    {
       "@type": "ProfilePage",
       "@id": "https://fernandoalbercapalacios.github.io/",
       "url": "https://fernandoalbercapalacios.github.io/",
       "name": "Fernando Alberca Palacios · Emprendedor digital",
+      "isPartOf": { "@id": "https://fernandoalbercapalacios.github.io/#sitio" },
       "mainEntity": { "@id": "https://fernandoalbercapalacios.github.io/#persona" }
     },
     {
